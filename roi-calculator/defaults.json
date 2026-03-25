@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "segment": "B2B SaaS company with 500-1000 employees",
+    "currency": "USD",
+    "last_reviewed": "2026-03-18",
+    "model_style": "proof_point",
+    "notes": [
+      "This version is intentionally simplified for a fast ROI story.",
+      "Only the highest-signal business levers are user-editable.",
+      "Benchmark assumptions are kept separately so the calculator stays understandable."
+    ]
+  },
+  "user_inputs": {
+    "monthly_inbound_volume": {
+      "label": "Monthly inbound volume",
+      "value": 2000,
+      "unit": "requests_per_month",
+      "editable": true,
+      "source_type": "inferred",
+      "source_note": "Benchmark-informed placeholder for a 500-1000 employee B2B SaaS team."
+    },
+    "hot_lead_share_pct": {
+      "label": "Hot lead share",
+      "value": 0.12,
+      "unit": "ratio",
+      "editable": true,
+      "source_type": "benchmark_range",
+      "source_note": "Anchored to inbound-to-MQL benchmarks of 11-15%."
+    },
+    "average_contract_value_usd": {
+      "label": "Average contract value",
+      "value": 35000,
+      "unit": "usd",
+      "editable": true,
+      "source_type": "benchmark_range_midpoint",
+      "source_note": "Midpoint of a $25k-$50k ACV range associated with a 3.3-month SaaS sales cycle."
+    },
+    "current_manual_triage_minutes": {
+      "label": "Current manual triage time",
+      "value": 15,
+      "unit": "minutes_per_case",
+      "editable": true,
+      "source_type": "inferred",
+      "source_note": "Conservative baseline for inbox review, CRM lookup, and routing."
+    },
+    "current_hot_lead_sla_rate_pct": {
+      "label": "Current five-minute SLA hit rate",
+      "value": 0.07,
+      "unit": "ratio",
+      "editable": true,
+      "source_type": "benchmark",
+      "source_note": "Anchored to benchmark data on how few teams respond within five minutes."
+    },
+    "blended_fully_loaded_hourly_cost_usd": {
+      "label": "Blended loaded hourly cost",
+      "value": 40,
+      "unit": "usd_per_hour",
+      "editable": true,
+      "source_type": "inferred",
+      "source_note": "Blended placeholder across support, revops, and sales labor."
+    },
+    "annual_system_cost_usd": {
+      "label": "Annual system cost",
+      "value": 132000,
+      "unit": "usd_per_year",
+      "editable": true,
+      "source_type": "inferred",
+      "source_note": "Combined platform, model, and maintenance run cost."
+    },
+    "one_time_implementation_cost_usd": {
+      "label": "One-time implementation cost",
+      "value": 60000,
+      "unit": "usd_once",
+      "editable": true,
+      "source_type": "inferred",
+      "source_note": "Initial build and rollout placeholder."
+    }
+  },
+  "agent_inputs": {
+    "agent_average_triage_minutes": {
+      "label": "Agent triage time",
+      "value": 4,
+      "unit": "minutes_per_case",
+      "editable": true,
+      "source_type": "placeholder"
+    },
+    "agent_hot_lead_sla_rate_pct": {
+      "label": "Agent five-minute SLA hit rate",
+      "value": 0.75,
+      "unit": "ratio",
+      "editable": true,
+      "source_type": "placeholder"
+    }
+  },
+  "internal_assumptions": {
+    "sla_realization_pct": {
+      "label": "SLA realization factor",
+      "value": 0.2,
+      "unit": "ratio",
+      "source_type": "inferred",
+      "source_note": "Conservative dampener so faster response does not fully convert into downstream wins."
+    },
+    "high_intent_meeting_rate_pct": {
+      "label": "High-intent meeting rate",
+      "value": 0.75,
+      "unit": "ratio",
+      "source_type": "benchmark_range",
+      "source_note": "Anchored to 75-80% high-intent lead to meeting benchmarks."
+    },
+    "meeting_to_opportunity_rate_pct": {
+      "label": "Meeting to opportunity rate",
+      "value": 0.42,
+      "unit": "ratio",
+      "source_type": "benchmark",
+      "source_note": "Anchored to SQL-to-opportunity benchmark."
+    },
+    "opportunity_to_close_rate_pct": {
+      "label": "Opportunity to close rate",
+      "value": 0.22,
+      "unit": "ratio",
+      "source_type": "benchmark",
+      "source_note": "Anchored to SDR-sourced opportunity-to-close benchmark."
+    }
+  },
+  "sources": [
+    {
+      "id": "gradient_benchmarks_2024",
+      "title": "Gradient Works B2B sales benchmarks",
+      "date": "2024-01-26",
+      "url": "https://www.gradient.works/blog/2024-b2b-sales-benchmarks",
+      "note": "Provides compiled funnel benchmarks, SLA benchmarks, and high-intent meeting rates."
+    },
+    {
+      "id": "xant_speed_to_lead",
+      "title": "XANT lead response research",
+      "date": "2013-11-20",
+      "url": "https://resources.insidesales.com/blog/xant-com-research-finds-more-companies-are-responding-to-leads-but-not-fast-enough/",
+      "note": "Lead response time and within-five-minutes qualification/connectivity deltas."
+    },
+    {
+      "id": "bls_customer_service",
+      "title": "BLS customer service representative wages",
+      "date": "2025-08-28",
+      "url": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm",
+      "note": "May 2024 wage benchmarks."
+    },
+    {
+      "id": "bls_sales_wholesale",
+      "title": "BLS wholesale trade wages",
+      "date": "2026-03-11",
+      "url": "https://www.bls.gov/iag/tgs/iag42.htm",
+      "note": "2024 wage benchmarks for technical and scientific sales reps."
+    },
+    {
+      "id": "paddle_state_of_saas",
+      "title": "Paddle State of SaaS meta report",
+      "date": "2022-04-07",
+      "url": "https://www.paddle.com/resources/state-of-saas-meta-report",
+      "note": "ACV ranges by sales-cycle length."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Company",
+  "type": "object",
+  "required": [
+    "company_id",
+    "company_name",
+    "domain",
+    "employee_count",
+    "region",
+    "industry",
+    "crm_used",
+    "has_sales_team",
+    "fit_tier",
+    "is_existing_customer",
+    "is_excluded",
+    "company_bucket"
+  ],
+  "properties": {
+    "company_id": { "type": "string" },
+    "company_name": { "type": "string" },
+    "domain": { "type": "string" },
+    "employee_count": { "type": "integer", "minimum": 0 },
+    "region": { "type": "string" },
+    "industry": { "type": "string" },
+    "crm_used": { "type": "string" },
+    "has_sales_team": { "type": "boolean" },
+    "fit_tier": { "type": "string" },
+    "is_existing_customer": { "type": "boolean" },
+    "is_excluded": { "type": "boolean" },
+    "company_bucket": { "type": "string" }
+  },
+  "additionalProperties": true
+}

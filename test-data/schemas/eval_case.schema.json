@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvalCase",
+  "type": "object",
+  "required": [
+    "case_id",
+    "expected_route",
+    "acceptable_routes",
+    "expect_draft",
+    "must_use_actions",
+    "forbidden_actions",
+    "expected_writeback",
+    "tool_fixtures"
+  ],
+  "properties": {
+    "case_id": { "type": "string" },
+    "expected_route": { "type": "string" },
+    "acceptable_routes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "expect_draft": { "type": "boolean" },
+    "must_use_actions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "forbidden_actions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "expected_writeback": { "type": "object" },
+    "tool_fixtures": { "type": "object" }
+  },
+  "additionalProperties": true
+}

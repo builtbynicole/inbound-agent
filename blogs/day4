@@ -1,0 +1,236 @@
+Day 4/15: Designing the System Architecture
+Where judgment lives, where rules live, and how the workflow stays bounded
+
+Once the eval was clear, the next question changed.
+
+It was no longer “how do I make this look agentic?”
+
+It was:
+
+what architecture gives the model room to use judgment without giving it control of the whole system?
+
+That is the Day 4 problem.
+
+The split I wanted
+The architecture I wanted has a simple division of labor.
+
+The model handles the bounded judgment calls:
+
+what kind of inbound this is
+
+whether more evidence is needed
+
+what step should happen next
+
+what route fits the evidence
+
+how the draft should sound
+
+The shell handles everything that should stay controlled:
+
+policy loading
+
+tool execution
+
+step limits
+
+validation
+
+trace logging
+
+writeback
+
+failure handling
+
+That split is the architecture.
+
+The state machine is one mechanism inside it, not the whole story.
+
+The design pressure that forced this
+One of the messy cases in the eval set needs to:
+
+read the inbound
+
+classify it
+
+check CRM
+
+check the company profile
+
+verify customer state
+
+choose a route
+
+draft a handoff
+
+escalate
+
+That is already 8 actions.
+
+I picked 8 as the cap because it covers the longest legitimate triage path in this workflow, but still forces the system to stop before extra investigation turns into drift. Past that point, the system is usually not getting meaningfully smarter. It is just getting slower and harder to trust.
+
+So if the loop stops at `COMPLETE` or `ESCALATE`, and the budget is 8 steps, I do not get to stay vague about state or actions anymore.
+
+I have to define the system precisely enough that the model cannot quietly invent a different workflow.
+
+What I built
+The architecture now has:
+
+a typed state object for each case
+
+a fixed 11-action menu
+
+a controller interface
+
+a deterministic shell that executes wrappers, records the trace, and performs writeback
+
+The point is not to make the model look autonomous.
+
+It is to make the workflow legible and controllable.
+
+The state I decided to keep
+The state object carries the evidence the next step actually depends on:
+
+the inbound message and sender metadata
+
+CRM lookup output
+
+company profile output
+
+prior interactions
+
+existing-customer verification
+
+controller judgments
+
+the final route
+
+draft state
+
+the action trace
+
+That list looks obvious after the fact. It was not obvious when I started.
+
+Too little state and the controller keeps re-reading the case like it has never seen it before.
+
+Too much state and you hand the controller a storage closet.
+
+I wanted the middle ground: enough memory to accumulate evidence, not so much junk that every step becomes a fresh parsing problem.
+
+Why the state has to vary by case
+An urgent, high-fit demo request is simple.
+
+It needs the inbound, CRM, company profile, a fit judgment, a route, and a draft.
+
+A support request from an existing customer is different.
+
+That path should care less about fit and more about prior interactions plus customer verification.
+
+The annoying case is the one that mixes support and new-buy intent and comes back with inconclusive customer state.
+
+That is why the state model has to preserve uncertainty instead of smoothing it away.
+
+What the model is allowed to do
+The model gets a narrow job:
+
+classify the inbound
+
+decide whether more evidence is needed
+
+choose the next allowed action
+
+estimate fit from the gathered context
+
+choose the final route
+
+draft the response
+
+That is the judgment surface.
+
+It is small on purpose.
+
+The model does not fetch policies.
+
+It does not write to Gmail directly.
+
+It does not decide whether tool outputs are valid.
+
+It does not invent new actions.
+
+It does not bypass the step budget.
+
+That all stays outside it.
+
+What stays deterministic
+The shell loads the policy snapshot, calls Gmail, HubSpot, and Airtable through the wrappers, updates the state, records every step, and performs writeback.
+
+That line matters more than it sounds.
+
+If the model can both reason and mutate the system directly, then “bounded” is doing very little work.
+
+The shell is where the bounds become real.
+
+The action menu
+The architecture enforces a fixed action menu:
+
+`READ_INBOUND`
+
+`LOOKUP_CRM`
+
+`LOOKUP_COMPANY_PROFILE`
+
+`READ_PRIOR_INTERACTIONS`
+
+`CLASSIFY_INTENT`
+
+`ESTIMATE_FIT`
+
+`CHECK_EXISTING_CUSTOMER`
+
+`CHOOSE_FINAL_ROUTE`
+
+`ESCALATE`
+
+`DRAFT_RESPONSE`
+
+`COMPLETE`
+
+The useful part is not the list. The useful part is that the loop has to live inside it.
+
+Spam cases skip drafting.
+
+Support cases consult prior interactions and customer checks.
+
+Low-fit sales-looking cases can still end in `REJECT`.
+
+Ambiguous cases can draft and then stop at `ESCALATE`.
+
+That last point forced the hardest decision in the architecture.
+
+Why `ESCALATE` is terminal
+I could have made every case end with `COMPLETE`.
+
+That would have been neat on paper and wrong in the system.
+
+If an ambiguous case has to draft and then escalate, a final `COMPLETE` step would turn an 8-step path into a 9-step path. The eval would be telling one story and the architecture would be enforcing another.
+
+So I made `ESCALATE` terminal.
+
+In this design, escalation performs the handoff and the writeback.
+
+Normal resolved routes still end at `COMPLETE`.
+
+That is the kind of decision that looks small until you do not make it and the whole design starts lying to you.
+
+What changed after building it
+Before this step, “bounded adaptive agent” was still mostly an architectural opinion.
+
+Now it has a system shape.
+
+I can point to the difference between a fast-track case, a support case, and an ambiguous handoff and show exactly why the loop behaves differently.
+
+More importantly, I can now say where judgment lives and where it does not.
+
+That is the threshold I wanted to cross before getting deeper into the controller contract itself.
+
+Tomorrow I’ll go one level deeper into the controller contract: what the model should be allowed to output, what the schema should reject, and how to keep action selection reliable when the case is messy.

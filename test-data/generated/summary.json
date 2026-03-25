@@ -1,0 +1,28 @@
+{
+  "companies": {
+    "total": 60,
+    "by_bucket": {
+      "high_fit": 20,
+      "medium_fit": 15,
+      "low_fit": 10,
+      "existing_customer": 5,
+      "excluded": 5,
+      "junk": 5
+    }
+  },
+  "contacts": {
+    "total": 120
+  },
+  "inbound_cases": {
+    "total": 80,
+    "by_expected_route": {
+      "SALES_FASTTRACK": 20,
+      "SALES_STANDARD": 15,
+      "NURTURE": 10,
+      "SUPPORT": 10,
+      "REJECT": 10,
+      "SPAM": 10,
+      "ESCALATE": 5
+    }
+  }
+}

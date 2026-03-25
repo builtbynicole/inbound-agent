@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inbound Triage ROI Calculator</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Inbound Triage Agent</p>
+        <h1>ROI Calculator</h1>
+        <p class="lede">
+          Benchmark-seeded for a B2B SaaS company with 500-1000 employees.
+          This version keeps only the few levers needed to prove the business point.
+        </p>
+      </section>
+
+      <section class="grid">
+        <div class="panel">
+          <h2>User Inputs</h2>
+          <div id="user-inputs" class="form-grid"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Agent Inputs</h2>
+          <div id="agent-inputs" class="form-grid"></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Outputs</h2>
+          <button id="reset-button" type="button">Reset Defaults</button>
+        </div>
+        <div id="outputs" class="metric-grid"></div>
+      </section>
+
+      <section class="grid">
+        <div class="panel">
+          <h2>What This Proves</h2>
+          <ul class="notes">
+            <li>If the agent cuts manual triage time, you get immediate labor savings.</li>
+            <li>If the agent improves five-minute response coverage for hot leads, you get revenue upside.</li>
+            <li>The benchmark assumptions are fixed behind the scenes so the user only edits the business levers that matter.</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h2>Fixed Benchmark Assumptions</h2>
+          <ul class="notes">
+            <li>Only 20% of SLA improvement is allowed to turn into funnel movement by default.</li>
+            <li>High-intent lead to meeting rate is fixed at 75%.</li>
+            <li>Meeting to opportunity rate is fixed at 42%.</li>
+            <li>Opportunity to close rate is fixed at 22%.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>

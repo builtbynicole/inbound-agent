@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "InboundCase",
+  "type": "object",
+  "required": [
+    "case_id",
+    "source_channel",
+    "sender_email",
+    "subject",
+    "body",
+    "expected_route",
+    "expected_reason",
+    "ambiguity_level"
+  ],
+  "properties": {
+    "case_id": { "type": "string" },
+    "source_channel": { "type": "string", "enum": ["email", "web_form"] },
+    "sender_email": { "type": "string" },
+    "subject": { "type": "string" },
+    "body": { "type": "string" },
+    "expected_route": { "type": "string" },
+    "expected_reason": { "type": "string" },
+    "ambiguity_level": { "type": "string", "enum": ["low", "medium", "high"] }
+  },
+  "additionalProperties": true
+}

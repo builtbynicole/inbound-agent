@@ -1,0 +1,21 @@
+{
+  "user_inputs": {
+    "monthly_inbound_volume": {
+      "value": 2750
+    },
+    "average_contract_value_usd": {
+      "value": 48000
+    },
+    "annual_system_cost_usd": {
+      "value": 160000
+    }
+  },
+  "agent_inputs": {
+    "agent_average_triage_minutes": {
+      "value": 3
+    },
+    "agent_hot_lead_sla_rate_pct": {
+      "value": 0.82
+    }
+  }
+}

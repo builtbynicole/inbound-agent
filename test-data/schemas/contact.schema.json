@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Contact",
+  "type": "object",
+  "required": [
+    "contact_id",
+    "first_name",
+    "last_name",
+    "email",
+    "title",
+    "department",
+    "seniority",
+    "company_domain",
+    "company_id",
+    "company_name",
+    "is_decision_maker",
+    "excluded_role",
+    "current_customer_flag"
+  ],
+  "properties": {
+    "contact_id": { "type": "string" },
+    "first_name": { "type": "string" },
+    "last_name": { "type": "string" },
+    "email": { "type": "string" },
+    "title": { "type": "string" },
+    "department": { "type": "string" },
+    "seniority": { "type": "string" },
+    "company_domain": { "type": "string" },
+    "company_id": { "type": "string" },
+    "company_name": { "type": "string" },
+    "is_decision_maker": { "type": "boolean" },
+    "excluded_role": { "type": "boolean" },
+    "current_customer_flag": { "type": "boolean" }
+  },
+  "additionalProperties": true
+}

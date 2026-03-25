@@ -1,0 +1,15 @@
+Day 4 of the series is up.
+
+This one is about system architecture.
+
+I wrote about:
+
+- where judgment lives
+- where hard rules live
+- how the action menu keeps the workflow bounded
+- why the shell should keep execution, validation, and writeback under control
+- why `ESCALATE` has to be terminal to keep the step budget coherent
+
+The short version: if the model is going to reason inside the workflow, the architecture has to decide where that reasoning stops.
+
+#AIAgents #AppliedAI #WorkflowAutomation #AIEngineering #RevOps #CustomerOps #GTMEngineering #Operations #B2BSaaS

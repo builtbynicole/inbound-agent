@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inbound-triage-agent"
+version = "0.1.0"
+description = "Integration scaffold for the inbound triage agent demo"
+requires-python = ">=3.10"
+dependencies = ["openai>=2.5.0"]
+
+[tool.setuptools.packages.find]
+include = ["triage_agent*"]

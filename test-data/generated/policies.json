@@ -1,0 +1,42 @@
+{
+  "routes": {
+    "SALES_FASTTRACK": "High-fit buyer with clear urgency, strong role, and direct evaluation intent.",
+    "SALES_STANDARD": "Qualified sales lead with credible business need but standard timing.",
+    "NURTURE": "Real prospect that is early-stage, low urgency, or not budget-ready.",
+    "SUPPORT": "Known existing customer or clear post-sale operational request.",
+    "REJECT": "Real sender but poor fit for ICP, exclusion rules, or business model mismatch.",
+    "SPAM": "Irrelevant solicitation, junk, automated outreach, or non-buyer noise.",
+    "ESCALATE": "Conflicting signals, unresolved customer state, or risky ambiguity."
+  },
+  "blocked_domains": [
+    "quotaforge-ai.com",
+    "competify-labs.com",
+    "agency-stack-partners.com",
+    "leadburst-services.com",
+    "revpilot-consulting.com",
+    "cryptofast-bonus.biz",
+    "winmoney-daily.biz",
+    "instant-seo-rocket.biz",
+    "lottery-syndicate-pro.biz",
+    "linkfarm-engine.biz"
+  ],
+  "excluded_roles": [
+    "Student Researcher",
+    "Freelance Marketer",
+    "Agency Owner",
+    "Growth Consultant",
+    "Principal Consultant"
+  ],
+  "crm_writeback_contract": {
+    "required_custom_fields": [
+      "ai_route",
+      "ai_confidence",
+      "ai_summary",
+      "source_channel"
+    ],
+    "native_fields_left_configurable": [
+      "lifecyclestage",
+      "hs_lead_status"
+    ]
+  }
+}

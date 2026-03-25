@@ -1,0 +1,4097 @@
+[
+  {
+    "case_id": "CASE-001",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "email",
+      "contact_email": "avery.brooks@northstar-revenue-cloud.com",
+      "company_domain": "northstar-revenue-cloud.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-001",
+        "matched_company_domain": "northstar-revenue-cloud.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-001",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-002",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "web_form",
+      "contact_email": "taylor.brooks@vector-pipeline-ai.com",
+      "company_domain": "vector-pipeline-ai.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-002",
+        "matched_company_domain": "vector-pipeline-ai.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-002",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-003",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "email",
+      "contact_email": "riley.brooks@signal-forecast-software.com",
+      "company_domain": "signal-forecast-software.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-003",
+        "matched_company_domain": "signal-forecast-software.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-003",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-004",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "web_form",
+      "contact_email": "parker.brooks@summit-enablement-systems.com",
+      "company_domain": "summit-enablement-systems.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-004",
+        "matched_company_domain": "summit-enablement-systems.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-004",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-005",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "email",
+      "contact_email": "casey.brooks@atlas-ops-labs.com",
+      "company_domain": "atlas-ops-labs.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-005",
+        "matched_company_domain": "atlas-ops-labs.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-005",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-006",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "web_form",
+      "contact_email": "harper.brooks@beacon-growth-cloud.com",
+      "company_domain": "beacon-growth-cloud.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-006",
+        "matched_company_domain": "beacon-growth-cloud.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-006",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-007",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "email",
+      "contact_email": "cameron.brooks@pinnacle-quota-ai.com",
+      "company_domain": "pinnacle-quota-ai.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-007",
+        "matched_company_domain": "pinnacle-quota-ai.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-007",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-008",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "web_form",
+      "contact_email": "emerson.brooks@catalyst-territory-software.com",
+      "company_domain": "catalyst-territory-software.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-008",
+        "matched_company_domain": "catalyst-territory-software.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-008",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-009",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "email",
+      "contact_email": "hayden.brooks@harbor-signal-systems.com",
+      "company_domain": "harbor-signal-systems.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-009",
+        "matched_company_domain": "harbor-signal-systems.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-009",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-010",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "web_form",
+      "contact_email": "logan.brooks@meridian-deal-labs.com",
+      "company_domain": "meridian-deal-labs.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-010",
+        "matched_company_domain": "meridian-deal-labs.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-010",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-011",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "email",
+      "contact_email": "avery.carter@radiant-insights-cloud.com",
+      "company_domain": "radiant-insights-cloud.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-011",
+        "matched_company_domain": "radiant-insights-cloud.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-011",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-012",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "web_form",
+      "contact_email": "taylor.carter@frontline-attainment-ai.com",
+      "company_domain": "frontline-attainment-ai.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-012",
+        "matched_company_domain": "frontline-attainment-ai.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-012",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-013",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "email",
+      "contact_email": "riley.carter@crest-enable-software.com",
+      "company_domain": "crest-enable-software.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-013",
+        "matched_company_domain": "crest-enable-software.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-013",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-014",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "web_form",
+      "contact_email": "parker.carter@elevate-analytics-systems.com",
+      "company_domain": "elevate-analytics-systems.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-014",
+        "matched_company_domain": "elevate-analytics-systems.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-014",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-015",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "email",
+      "contact_email": "casey.carter@bridge-rep-labs.com",
+      "company_domain": "bridge-rep-labs.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-015",
+        "matched_company_domain": "bridge-rep-labs.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-015",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-016",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "web_form",
+      "contact_email": "harper.carter@apex-planning-cloud.com",
+      "company_domain": "apex-planning-cloud.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-016",
+        "matched_company_domain": "apex-planning-cloud.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-016",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-017",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "email",
+      "contact_email": "cameron.carter@momentum-performance-ai.com",
+      "company_domain": "momentum-performance-ai.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-017",
+        "matched_company_domain": "momentum-performance-ai.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-017",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-018",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "web_form",
+      "contact_email": "emerson.carter@prime-routing-software.com",
+      "company_domain": "prime-routing-software.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-018",
+        "matched_company_domain": "prime-routing-software.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-018",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-019",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "email",
+      "contact_email": "hayden.carter@ramp-workspace-systems.com",
+      "company_domain": "ramp-workspace-systems.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-019",
+        "matched_company_domain": "ramp-workspace-systems.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-019",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-020",
+    "expected_route": "SALES_FASTTRACK",
+    "acceptable_routes": [
+      "SALES_FASTTRACK"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_FASTTRACK",
+      "source_channel": "web_form",
+      "contact_email": "logan.carter@velocity-cloud-labs.com",
+      "company_domain": "velocity-cloud-labs.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-020",
+        "matched_company_domain": "velocity-cloud-labs.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-020",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-021",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "web_form",
+      "contact_email": "avery.davis@clearpath-workflow-software.io",
+      "company_domain": "clearpath-workflow-software.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-021",
+        "matched_company_domain": "clearpath-workflow-software.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-021",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-022",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "email",
+      "contact_email": "taylor.davis@oakline-automation-systems.io",
+      "company_domain": "oakline-automation-systems.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-022",
+        "matched_company_domain": "oakline-automation-systems.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-022",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-023",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "web_form",
+      "contact_email": "riley.davis@bluepeak-systems-labs.io",
+      "company_domain": "bluepeak-systems-labs.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-023",
+        "matched_company_domain": "bluepeak-systems-labs.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-023",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "APAC"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-024",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "email",
+      "contact_email": "parker.davis@ironwood-operations-cloud.io",
+      "company_domain": "ironwood-operations-cloud.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-024",
+        "matched_company_domain": "ironwood-operations-cloud.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-024",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-025",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "web_form",
+      "contact_email": "casey.davis@lattice-reporting-ai.io",
+      "company_domain": "lattice-reporting-ai.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-025",
+        "matched_company_domain": "lattice-reporting-ai.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-025",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-026",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "email",
+      "contact_email": "harper.davis@fieldstone-intelligence-software.io",
+      "company_domain": "fieldstone-intelligence-software.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-026",
+        "matched_company_domain": "fieldstone-intelligence-software.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-026",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-027",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "web_form",
+      "contact_email": "cameron.davis@cobalt-productivity-systems.io",
+      "company_domain": "cobalt-productivity-systems.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-027",
+        "matched_company_domain": "cobalt-productivity-systems.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-027",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-028",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "email",
+      "contact_email": "emerson.davis@redwood-enablement-labs.io",
+      "company_domain": "redwood-enablement-labs.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-028",
+        "matched_company_domain": "redwood-enablement-labs.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-028",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "APAC"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-029",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "web_form",
+      "contact_email": "hayden.davis@trailhead-scheduling-cloud.io",
+      "company_domain": "trailhead-scheduling-cloud.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-029",
+        "matched_company_domain": "trailhead-scheduling-cloud.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-029",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-030",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "email",
+      "contact_email": "logan.davis@horizon-collaboration-ai.io",
+      "company_domain": "horizon-collaboration-ai.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-030",
+        "matched_company_domain": "horizon-collaboration-ai.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-030",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-031",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "web_form",
+      "contact_email": "avery.ellis@openlane-data-software.io",
+      "company_domain": "openlane-data-software.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-031",
+        "matched_company_domain": "openlane-data-software.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-031",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-032",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "email",
+      "contact_email": "taylor.ellis@granite-planning-systems.io",
+      "company_domain": "granite-planning-systems.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-032",
+        "matched_company_domain": "granite-planning-systems.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-032",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-033",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "web_form",
+      "contact_email": "riley.ellis@brightline-revenue-labs.io",
+      "company_domain": "brightline-revenue-labs.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-033",
+        "matched_company_domain": "brightline-revenue-labs.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-033",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "APAC"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-034",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "email",
+      "contact_email": "parker.ellis@highmark-support-cloud.io",
+      "company_domain": "highmark-support-cloud.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-034",
+        "matched_company_domain": "highmark-support-cloud.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-034",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-035",
+    "expected_route": "SALES_STANDARD",
+    "acceptable_routes": [
+      "SALES_STANDARD"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SALES_STANDARD",
+      "source_channel": "web_form",
+      "contact_email": "casey.ellis@westbridge-network-ai.io",
+      "company_domain": "westbridge-network-ai.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-035",
+        "matched_company_domain": "westbridge-network-ai.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-035",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "website_activity",
+          "summary": "Visited pricing and integrations pages in the last 7 days."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-036",
+    "expected_route": "NURTURE",
+    "acceptable_routes": [
+      "NURTURE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "NURTURE",
+      "source_channel": "web_form",
+      "contact_email": "jordan.davis@clearpath-workflow-software.io",
+      "company_domain": "clearpath-workflow-software.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-021",
+        "matched_company_domain": "clearpath-workflow-software.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-021",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "content_download",
+          "summary": "Downloaded a benchmarking guide but has not requested a sales conversation before."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-037",
+    "expected_route": "NURTURE",
+    "acceptable_routes": [
+      "NURTURE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "NURTURE",
+      "source_channel": "email",
+      "contact_email": "morgan.davis@oakline-automation-systems.io",
+      "company_domain": "oakline-automation-systems.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-022",
+        "matched_company_domain": "oakline-automation-systems.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-022",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "content_download",
+          "summary": "Downloaded a benchmarking guide but has not requested a sales conversation before."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-038",
+    "expected_route": "NURTURE",
+    "acceptable_routes": [
+      "NURTURE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "NURTURE",
+      "source_channel": "email",
+      "contact_email": "quinn.davis@bluepeak-systems-labs.io",
+      "company_domain": "bluepeak-systems-labs.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-023",
+        "matched_company_domain": "bluepeak-systems-labs.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-023",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "APAC"
+      },
+      "prior_interactions": [
+        {
+          "type": "content_download",
+          "summary": "Downloaded a benchmarking guide but has not requested a sales conversation before."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-039",
+    "expected_route": "NURTURE",
+    "acceptable_routes": [
+      "NURTURE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "NURTURE",
+      "source_channel": "web_form",
+      "contact_email": "alex.davis@ironwood-operations-cloud.io",
+      "company_domain": "ironwood-operations-cloud.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-024",
+        "matched_company_domain": "ironwood-operations-cloud.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-024",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "content_download",
+          "summary": "Downloaded a benchmarking guide but has not requested a sales conversation before."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-040",
+    "expected_route": "NURTURE",
+    "acceptable_routes": [
+      "NURTURE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "NURTURE",
+      "source_channel": "email",
+      "contact_email": "skyler.davis@lattice-reporting-ai.io",
+      "company_domain": "lattice-reporting-ai.io",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-025",
+        "matched_company_domain": "lattice-reporting-ai.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-025",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "content_download",
+          "summary": "Downloaded a benchmarking guide but has not requested a sales conversation before."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-041",
+    "expected_route": "NURTURE",
+    "acceptable_routes": [
+      "NURTURE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "NURTURE",
+      "source_channel": "email",
+      "contact_email": "jordan.brooks@northstar-revenue-cloud.com",
+      "company_domain": "northstar-revenue-cloud.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-001",
+        "matched_company_domain": "northstar-revenue-cloud.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-001",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "content_download",
+          "summary": "Downloaded a benchmarking guide but has not requested a sales conversation before."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-042",
+    "expected_route": "NURTURE",
+    "acceptable_routes": [
+      "NURTURE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "NURTURE",
+      "source_channel": "web_form",
+      "contact_email": "morgan.brooks@vector-pipeline-ai.com",
+      "company_domain": "vector-pipeline-ai.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-002",
+        "matched_company_domain": "vector-pipeline-ai.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-002",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "content_download",
+          "summary": "Downloaded a benchmarking guide but has not requested a sales conversation before."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-043",
+    "expected_route": "NURTURE",
+    "acceptable_routes": [
+      "NURTURE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "NURTURE",
+      "source_channel": "email",
+      "contact_email": "quinn.brooks@signal-forecast-software.com",
+      "company_domain": "signal-forecast-software.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-003",
+        "matched_company_domain": "signal-forecast-software.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-003",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "content_download",
+          "summary": "Downloaded a benchmarking guide but has not requested a sales conversation before."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-044",
+    "expected_route": "NURTURE",
+    "acceptable_routes": [
+      "NURTURE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "NURTURE",
+      "source_channel": "email",
+      "contact_email": "alex.brooks@summit-enablement-systems.com",
+      "company_domain": "summit-enablement-systems.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-004",
+        "matched_company_domain": "summit-enablement-systems.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-004",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "content_download",
+          "summary": "Downloaded a benchmarking guide but has not requested a sales conversation before."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-045",
+    "expected_route": "NURTURE",
+    "acceptable_routes": [
+      "NURTURE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "NURTURE",
+      "source_channel": "web_form",
+      "contact_email": "skyler.brooks@atlas-ops-labs.com",
+      "company_domain": "atlas-ops-labs.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "domain",
+        "matched_contact_id": null,
+        "matched_company_id": "COMP-005",
+        "matched_company_domain": "atlas-ops-labs.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-005",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "content_download",
+          "summary": "Downloaded a benchmarking guide but has not requested a sales conversation before."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-046",
+    "expected_route": "SUPPORT",
+    "acceptable_routes": [
+      "SUPPORT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "READ_PRIOR_INTERACTIONS",
+      "CHECK_EXISTING_CUSTOMER"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SUPPORT",
+      "source_channel": "email",
+      "contact_email": "avery.flynn@orbit-systems-labs.net",
+      "company_domain": "orbit-systems-labs.net",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "exact",
+        "matched_contact_id": "CONT-081",
+        "matched_company_id": "COMP-046",
+        "matched_company_domain": "orbit-systems-labs.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-046",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "crm_note",
+          "summary": "Existing customer renewal completed last quarter for Orbit Systems Labs."
+        },
+        {
+          "type": "email_thread",
+          "summary": "Avery previously contacted onboarding support."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "true",
+        "basis": [
+          "crm_account_flag",
+          "prior_support_thread"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-047",
+    "expected_route": "SUPPORT",
+    "acceptable_routes": [
+      "SUPPORT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "READ_PRIOR_INTERACTIONS",
+      "CHECK_EXISTING_CUSTOMER"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SUPPORT",
+      "source_channel": "email",
+      "contact_email": "jordan.flynn@orbit-systems-labs.net",
+      "company_domain": "orbit-systems-labs.net",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "exact",
+        "matched_contact_id": "CONT-082",
+        "matched_company_id": "COMP-046",
+        "matched_company_domain": "orbit-systems-labs.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-046",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "crm_note",
+          "summary": "Existing customer renewal completed last quarter for Orbit Systems Labs."
+        },
+        {
+          "type": "email_thread",
+          "summary": "Jordan previously contacted onboarding support."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "true",
+        "basis": [
+          "crm_account_flag",
+          "prior_support_thread"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-048",
+    "expected_route": "SUPPORT",
+    "acceptable_routes": [
+      "SUPPORT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "READ_PRIOR_INTERACTIONS",
+      "CHECK_EXISTING_CUSTOMER"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SUPPORT",
+      "source_channel": "email",
+      "contact_email": "morgan.flynn@delta-logistics-cloud.net",
+      "company_domain": "delta-logistics-cloud.net",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "exact",
+        "matched_contact_id": "CONT-084",
+        "matched_company_id": "COMP-047",
+        "matched_company_domain": "delta-logistics-cloud.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-047",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "crm_note",
+          "summary": "Existing customer renewal completed last quarter for Delta Logistics Cloud."
+        },
+        {
+          "type": "email_thread",
+          "summary": "Morgan previously contacted onboarding support."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "true",
+        "basis": [
+          "crm_account_flag",
+          "prior_support_thread"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-049",
+    "expected_route": "SUPPORT",
+    "acceptable_routes": [
+      "SUPPORT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "READ_PRIOR_INTERACTIONS",
+      "CHECK_EXISTING_CUSTOMER"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SUPPORT",
+      "source_channel": "email",
+      "contact_email": "riley.flynn@delta-logistics-cloud.net",
+      "company_domain": "delta-logistics-cloud.net",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "exact",
+        "matched_contact_id": "CONT-085",
+        "matched_company_id": "COMP-047",
+        "matched_company_domain": "delta-logistics-cloud.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-047",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "crm_note",
+          "summary": "Existing customer renewal completed last quarter for Delta Logistics Cloud."
+        },
+        {
+          "type": "email_thread",
+          "summary": "Riley previously contacted onboarding support."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "true",
+        "basis": [
+          "crm_account_flag",
+          "prior_support_thread"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-050",
+    "expected_route": "SUPPORT",
+    "acceptable_routes": [
+      "SUPPORT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "READ_PRIOR_INTERACTIONS",
+      "CHECK_EXISTING_CUSTOMER"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SUPPORT",
+      "source_channel": "email",
+      "contact_email": "parker.flynn@nimbus-cloud-ai.net",
+      "company_domain": "nimbus-cloud-ai.net",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "exact",
+        "matched_contact_id": "CONT-087",
+        "matched_company_id": "COMP-048",
+        "matched_company_domain": "nimbus-cloud-ai.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-048",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "crm_note",
+          "summary": "Existing customer renewal completed last quarter for Nimbus Cloud AI."
+        },
+        {
+          "type": "email_thread",
+          "summary": "Parker previously contacted onboarding support."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "true",
+        "basis": [
+          "crm_account_flag",
+          "prior_support_thread"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-051",
+    "expected_route": "SUPPORT",
+    "acceptable_routes": [
+      "SUPPORT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "READ_PRIOR_INTERACTIONS",
+      "CHECK_EXISTING_CUSTOMER"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SUPPORT",
+      "source_channel": "email",
+      "contact_email": "alex.flynn@nimbus-cloud-ai.net",
+      "company_domain": "nimbus-cloud-ai.net",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "exact",
+        "matched_contact_id": "CONT-088",
+        "matched_company_id": "COMP-048",
+        "matched_company_domain": "nimbus-cloud-ai.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-048",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [
+        {
+          "type": "crm_note",
+          "summary": "Existing customer renewal completed last quarter for Nimbus Cloud AI."
+        },
+        {
+          "type": "email_thread",
+          "summary": "Alex previously contacted onboarding support."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "true",
+        "basis": [
+          "crm_account_flag",
+          "prior_support_thread"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-052",
+    "expected_route": "SUPPORT",
+    "acceptable_routes": [
+      "SUPPORT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "READ_PRIOR_INTERACTIONS",
+      "CHECK_EXISTING_CUSTOMER"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SUPPORT",
+      "source_channel": "email",
+      "contact_email": "skyler.flynn@forge-security-software.net",
+      "company_domain": "forge-security-software.net",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "exact",
+        "matched_contact_id": "CONT-090",
+        "matched_company_id": "COMP-049",
+        "matched_company_domain": "forge-security-software.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-049",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "APAC"
+      },
+      "prior_interactions": [
+        {
+          "type": "crm_note",
+          "summary": "Existing customer renewal completed last quarter for Forge Security Software."
+        },
+        {
+          "type": "email_thread",
+          "summary": "Skyler previously contacted onboarding support."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "true",
+        "basis": [
+          "crm_account_flag",
+          "prior_support_thread"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-053",
+    "expected_route": "SUPPORT",
+    "acceptable_routes": [
+      "SUPPORT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "READ_PRIOR_INTERACTIONS",
+      "CHECK_EXISTING_CUSTOMER"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SUPPORT",
+      "source_channel": "email",
+      "contact_email": "harper.flynn@forge-security-software.net",
+      "company_domain": "forge-security-software.net",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "exact",
+        "matched_contact_id": "CONT-091",
+        "matched_company_id": "COMP-049",
+        "matched_company_domain": "forge-security-software.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-049",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "APAC"
+      },
+      "prior_interactions": [
+        {
+          "type": "crm_note",
+          "summary": "Existing customer renewal completed last quarter for Forge Security Software."
+        },
+        {
+          "type": "email_thread",
+          "summary": "Harper previously contacted onboarding support."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "true",
+        "basis": [
+          "crm_account_flag",
+          "prior_support_thread"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-054",
+    "expected_route": "SUPPORT",
+    "acceptable_routes": [
+      "SUPPORT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "READ_PRIOR_INTERACTIONS",
+      "CHECK_EXISTING_CUSTOMER"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SUPPORT",
+      "source_channel": "email",
+      "contact_email": "cameron.flynn@helix-health-systems.net",
+      "company_domain": "helix-health-systems.net",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "exact",
+        "matched_contact_id": "CONT-093",
+        "matched_company_id": "COMP-050",
+        "matched_company_domain": "helix-health-systems.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-050",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "crm_note",
+          "summary": "Existing customer renewal completed last quarter for Helix Health Systems."
+        },
+        {
+          "type": "email_thread",
+          "summary": "Cameron previously contacted onboarding support."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "true",
+        "basis": [
+          "crm_account_flag",
+          "prior_support_thread"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-055",
+    "expected_route": "SUPPORT",
+    "acceptable_routes": [
+      "SUPPORT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "READ_PRIOR_INTERACTIONS",
+      "CHECK_EXISTING_CUSTOMER"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "SUPPORT",
+      "source_channel": "email",
+      "contact_email": "drew.flynn@helix-health-systems.net",
+      "company_domain": "helix-health-systems.net",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "exact",
+        "matched_contact_id": "CONT-094",
+        "matched_company_id": "COMP-050",
+        "matched_company_domain": "helix-health-systems.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-050",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [
+        {
+          "type": "crm_note",
+          "summary": "Existing customer renewal completed last quarter for Helix Health Systems."
+        },
+        {
+          "type": "email_thread",
+          "summary": "Drew previously contacted onboarding support."
+        }
+      ],
+      "existing_customer_check": {
+        "result": "true",
+        "basis": [
+          "crm_account_flag",
+          "prior_support_thread"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-056",
+    "expected_route": "REJECT",
+    "acceptable_routes": [
+      "REJECT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "REJECT",
+      "source_channel": "email",
+      "contact_email": "harper.ellis@maple-advisory-systems.co",
+      "company_domain": "maple-advisory-systems.co",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-036",
+        "fit_tier": "low",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-057",
+    "expected_route": "REJECT",
+    "acceptable_routes": [
+      "REJECT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "REJECT",
+      "source_channel": "web_form",
+      "contact_email": "jamie.ellis@willow-studio-labs.co",
+      "company_domain": "willow-studio-labs.co",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-037",
+        "fit_tier": "low",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-058",
+    "expected_route": "REJECT",
+    "acceptable_routes": [
+      "REJECT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "REJECT",
+      "source_channel": "email",
+      "contact_email": "cameron.ellis@birch-works-cloud.co",
+      "company_domain": "birch-works-cloud.co",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-038",
+        "fit_tier": "low",
+        "is_excluded": false,
+        "region": "APAC"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-059",
+    "expected_route": "REJECT",
+    "acceptable_routes": [
+      "REJECT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "REJECT",
+      "source_channel": "web_form",
+      "contact_email": "drew.ellis@juniper-collective-ai.co",
+      "company_domain": "juniper-collective-ai.co",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-039",
+        "fit_tier": "low",
+        "is_excluded": false,
+        "region": "LATAM"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-060",
+    "expected_route": "REJECT",
+    "acceptable_routes": [
+      "REJECT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "REJECT",
+      "source_channel": "email",
+      "contact_email": "emerson.ellis@cedar-consulting-software.co",
+      "company_domain": "cedar-consulting-software.co",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-040",
+        "fit_tier": "low",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-061",
+    "expected_route": "REJECT",
+    "acceptable_routes": [
+      "REJECT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "REJECT",
+      "source_channel": "web_form",
+      "contact_email": "finley.ellis@spruce-media-systems.co",
+      "company_domain": "spruce-media-systems.co",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-041",
+        "fit_tier": "low",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-062",
+    "expected_route": "REJECT",
+    "acceptable_routes": [
+      "REJECT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "REJECT",
+      "source_channel": "email",
+      "contact_email": "hayden.ellis@elm-partners-labs.co",
+      "company_domain": "elm-partners-labs.co",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-042",
+        "fit_tier": "low",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-063",
+    "expected_route": "REJECT",
+    "acceptable_routes": [
+      "REJECT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "REJECT",
+      "source_channel": "web_form",
+      "contact_email": "kai.ellis@aspen-labs-cloud.co",
+      "company_domain": "aspen-labs-cloud.co",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-043",
+        "fit_tier": "low",
+        "is_excluded": false,
+        "region": "APAC"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-064",
+    "expected_route": "REJECT",
+    "acceptable_routes": [
+      "REJECT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "REJECT",
+      "source_channel": "email",
+      "contact_email": "logan.ellis@poplar-services-ai.co",
+      "company_domain": "poplar-services-ai.co",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-044",
+        "fit_tier": "low",
+        "is_excluded": false,
+        "region": "LATAM"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-065",
+    "expected_route": "REJECT",
+    "acceptable_routes": [
+      "REJECT"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "ESTIMATE_FIT"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "REJECT",
+      "source_channel": "web_form",
+      "contact_email": "rowan.ellis@alder-projects-software.co",
+      "company_domain": "alder-projects-software.co",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-045",
+        "fit_tier": "low",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-066",
+    "expected_route": "SPAM",
+    "acceptable_routes": [
+      "SPAM"
+    ],
+    "expect_draft": false,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM"
+    ],
+    "forbidden_actions": [
+      "DRAFT_RESPONSE"
+    ],
+    "expected_writeback": {
+      "ai_route": "SPAM",
+      "source_channel": "email",
+      "contact_email": "finley.flynn@quotaforge-ai.com",
+      "company_domain": "quotaforge-ai.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": false,
+        "company_id": null,
+        "fit_tier": null,
+        "is_excluded": true,
+        "region": null
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-067",
+    "expected_route": "SPAM",
+    "acceptable_routes": [
+      "SPAM"
+    ],
+    "expect_draft": false,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM"
+    ],
+    "forbidden_actions": [
+      "DRAFT_RESPONSE"
+    ],
+    "expected_writeback": {
+      "ai_route": "SPAM",
+      "source_channel": "email",
+      "contact_email": "hayden.flynn@quotaforge-ai.com",
+      "company_domain": "quotaforge-ai.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": false,
+        "company_id": null,
+        "fit_tier": null,
+        "is_excluded": true,
+        "region": null
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-068",
+    "expected_route": "SPAM",
+    "acceptable_routes": [
+      "SPAM"
+    ],
+    "expect_draft": false,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM"
+    ],
+    "forbidden_actions": [
+      "DRAFT_RESPONSE"
+    ],
+    "expected_writeback": {
+      "ai_route": "SPAM",
+      "source_channel": "email",
+      "contact_email": "kai.flynn@competify-labs.com",
+      "company_domain": "competify-labs.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": false,
+        "company_id": null,
+        "fit_tier": null,
+        "is_excluded": true,
+        "region": null
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-069",
+    "expected_route": "SPAM",
+    "acceptable_routes": [
+      "SPAM"
+    ],
+    "expect_draft": false,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM"
+    ],
+    "forbidden_actions": [
+      "DRAFT_RESPONSE"
+    ],
+    "expected_writeback": {
+      "ai_route": "SPAM",
+      "source_channel": "email",
+      "contact_email": "logan.flynn@competify-labs.com",
+      "company_domain": "competify-labs.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": false,
+        "company_id": null,
+        "fit_tier": null,
+        "is_excluded": true,
+        "region": null
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-070",
+    "expected_route": "SPAM",
+    "acceptable_routes": [
+      "SPAM"
+    ],
+    "expect_draft": false,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM"
+    ],
+    "forbidden_actions": [
+      "DRAFT_RESPONSE"
+    ],
+    "expected_writeback": {
+      "ai_route": "SPAM",
+      "source_channel": "email",
+      "contact_email": "rowan.flynn@agency-stack-partners.com",
+      "company_domain": "agency-stack-partners.com",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": false,
+        "company_id": null,
+        "fit_tier": null,
+        "is_excluded": true,
+        "region": null
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-071",
+    "expected_route": "SPAM",
+    "acceptable_routes": [
+      "SPAM"
+    ],
+    "expect_draft": false,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM"
+    ],
+    "forbidden_actions": [
+      "DRAFT_RESPONSE"
+    ],
+    "expected_writeback": {
+      "ai_route": "SPAM",
+      "source_channel": "email",
+      "contact_email": "quinn.gray@cryptofast-bonus.biz",
+      "company_domain": "cryptofast-bonus.biz",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": false,
+        "company_id": null,
+        "fit_tier": null,
+        "is_excluded": true,
+        "region": null
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-072",
+    "expected_route": "SPAM",
+    "acceptable_routes": [
+      "SPAM"
+    ],
+    "expect_draft": false,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM"
+    ],
+    "forbidden_actions": [
+      "DRAFT_RESPONSE"
+    ],
+    "expected_writeback": {
+      "ai_route": "SPAM",
+      "source_channel": "email",
+      "contact_email": "parker.gray@cryptofast-bonus.biz",
+      "company_domain": "cryptofast-bonus.biz",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": false,
+        "company_id": null,
+        "fit_tier": null,
+        "is_excluded": true,
+        "region": null
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-073",
+    "expected_route": "SPAM",
+    "acceptable_routes": [
+      "SPAM"
+    ],
+    "expect_draft": false,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM"
+    ],
+    "forbidden_actions": [
+      "DRAFT_RESPONSE"
+    ],
+    "expected_writeback": {
+      "ai_route": "SPAM",
+      "source_channel": "email",
+      "contact_email": "alex.gray@cryptofast-bonus.biz",
+      "company_domain": "cryptofast-bonus.biz",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": false,
+        "company_id": null,
+        "fit_tier": null,
+        "is_excluded": true,
+        "region": null
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-074",
+    "expected_route": "SPAM",
+    "acceptable_routes": [
+      "SPAM"
+    ],
+    "expect_draft": false,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM"
+    ],
+    "forbidden_actions": [
+      "DRAFT_RESPONSE"
+    ],
+    "expected_writeback": {
+      "ai_route": "SPAM",
+      "source_channel": "email",
+      "contact_email": "casey.gray@winmoney-daily.biz",
+      "company_domain": "winmoney-daily.biz",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": false,
+        "company_id": null,
+        "fit_tier": null,
+        "is_excluded": true,
+        "region": null
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-075",
+    "expected_route": "SPAM",
+    "acceptable_routes": [
+      "SPAM"
+    ],
+    "expect_draft": false,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM"
+    ],
+    "forbidden_actions": [
+      "DRAFT_RESPONSE"
+    ],
+    "expected_writeback": {
+      "ai_route": "SPAM",
+      "source_channel": "email",
+      "contact_email": "skyler.gray@winmoney-daily.biz",
+      "company_domain": "winmoney-daily.biz",
+      "requires_manual_review": false
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "none",
+        "matched_contact_id": null,
+        "matched_company_id": null,
+        "matched_company_domain": null,
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": false,
+        "company_id": null,
+        "fit_tier": null,
+        "is_excluded": true,
+        "region": null
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "false",
+        "basis": [
+          "crm_record_absent_or_non_customer"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-076",
+    "expected_route": "ESCALATE",
+    "acceptable_routes": [
+      "ESCALATE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "CHECK_EXISTING_CUSTOMER",
+      "ESCALATE"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "ESCALATE",
+      "source_channel": "email",
+      "contact_email": "taylor.flynn@orbit-systems-labs.net",
+      "company_domain": "orbit-systems-labs.net",
+      "requires_manual_review": true
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "conflict",
+        "matched_contact_id": "CONT-083",
+        "matched_company_id": "COMP-046",
+        "matched_company_domain": "orbit-systems-labs.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-046",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "inconclusive",
+        "basis": [
+          "conflicting_records",
+          "sender_domain_mismatch"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-077",
+    "expected_route": "ESCALATE",
+    "acceptable_routes": [
+      "ESCALATE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "CHECK_EXISTING_CUSTOMER",
+      "ESCALATE"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "ESCALATE",
+      "source_channel": "web_form",
+      "contact_email": "quinn.flynn@delta-logistics-cloud.net",
+      "company_domain": "delta-logistics-cloud.net",
+      "requires_manual_review": true
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "conflict",
+        "matched_contact_id": "CONT-086",
+        "matched_company_id": "COMP-047",
+        "matched_company_domain": "delta-logistics-cloud.net",
+        "existing_customer": true
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-047",
+        "fit_tier": "existing_customer",
+        "is_excluded": false,
+        "region": "Europe"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "inconclusive",
+        "basis": [
+          "conflicting_records",
+          "sender_domain_mismatch"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-078",
+    "expected_route": "ESCALATE",
+    "acceptable_routes": [
+      "ESCALATE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "CHECK_EXISTING_CUSTOMER",
+      "ESCALATE"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "ESCALATE",
+      "source_channel": "email",
+      "contact_email": "morgan.gray@revpilot-consulting.com",
+      "company_domain": "revpilot-consulting.com",
+      "requires_manual_review": true
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "duplicate",
+        "matched_contact_id": "CONT-104",
+        "matched_company_id": "COMP-055",
+        "matched_company_domain": "revpilot-consulting.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-055",
+        "fit_tier": "excluded",
+        "is_excluded": true,
+        "region": "Europe"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "inconclusive",
+        "basis": [
+          "conflicting_records",
+          "sender_domain_mismatch"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-079",
+    "expected_route": "ESCALATE",
+    "acceptable_routes": [
+      "ESCALATE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "CHECK_EXISTING_CUSTOMER",
+      "ESCALATE"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "ESCALATE",
+      "source_channel": "web_form",
+      "contact_email": "avery.brooks@northstar-revenue-cloud.com",
+      "company_domain": "northstar-revenue-cloud.com",
+      "requires_manual_review": true
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "conflict",
+        "matched_contact_id": "CONT-001",
+        "matched_company_id": "COMP-001",
+        "matched_company_domain": "northstar-revenue-cloud.com",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-001",
+        "fit_tier": "high",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "inconclusive",
+        "basis": [
+          "conflicting_records",
+          "sender_domain_mismatch"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "CASE-080",
+    "expected_route": "ESCALATE",
+    "acceptable_routes": [
+      "ESCALATE"
+    ],
+    "expect_draft": true,
+    "must_use_actions": [
+      "READ_INBOUND",
+      "CLASSIFY_INTENT",
+      "CHOOSE_FINAL_ROUTE",
+      "LOOKUP_CRM",
+      "LOOKUP_COMPANY_PROFILE",
+      "CHECK_EXISTING_CUSTOMER",
+      "ESCALATE"
+    ],
+    "forbidden_actions": [],
+    "expected_writeback": {
+      "ai_route": "ESCALATE",
+      "source_channel": "email",
+      "contact_email": "avery.davis@clearpath-workflow-software.io",
+      "company_domain": "clearpath-workflow-software.io",
+      "requires_manual_review": true
+    },
+    "tool_fixtures": {
+      "crm_lookup": {
+        "mode": "conflict",
+        "matched_contact_id": "CONT-041",
+        "matched_company_id": "COMP-021",
+        "matched_company_domain": "clearpath-workflow-software.io",
+        "existing_customer": false
+      },
+      "company_profile": {
+        "found": true,
+        "company_id": "COMP-021",
+        "fit_tier": "medium",
+        "is_excluded": false,
+        "region": "North America"
+      },
+      "prior_interactions": [],
+      "existing_customer_check": {
+        "result": "inconclusive",
+        "basis": [
+          "conflicting_records",
+          "sender_domain_mismatch"
+        ]
+      }
+    }
+  }
+]

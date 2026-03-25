@@ -1,0 +1,61 @@
+company_id,company_name,domain,employee_count,region,industry,crm_used,has_sales_team,fit_tier,is_existing_customer,is_excluded,company_bucket
+COMP-001,Northstar Revenue Cloud,northstar-revenue-cloud.com,265,North America,B2B SaaS,Salesforce,True,high,False,False,high_fit
+COMP-002,Vector Pipeline AI,vector-pipeline-ai.com,350,North America,FinTech,HubSpot,True,high,False,False,high_fit
+COMP-003,Signal Forecast Software,signal-forecast-software.com,435,Europe,HealthTech,Pipedrive,True,high,False,False,high_fit
+COMP-004,Summit Enablement Systems,summit-enablement-systems.com,520,North America,DevTools,Salesforce,True,high,False,False,high_fit
+COMP-005,Atlas Ops Labs,atlas-ops-labs.com,605,Europe,Cybersecurity,HubSpot,True,high,False,False,high_fit
+COMP-006,Beacon Growth Cloud,beacon-growth-cloud.com,690,North America,B2B SaaS,Salesforce,True,high,False,False,high_fit
+COMP-007,Pinnacle Quota AI,pinnacle-quota-ai.com,775,North America,FinTech,HubSpot,True,high,False,False,high_fit
+COMP-008,Catalyst Territory Software,catalyst-territory-software.com,860,Europe,HealthTech,Pipedrive,True,high,False,False,high_fit
+COMP-009,Harbor Signal Systems,harbor-signal-systems.com,945,North America,DevTools,Salesforce,True,high,False,False,high_fit
+COMP-010,Meridian Deal Labs,meridian-deal-labs.com,1030,Europe,Cybersecurity,HubSpot,True,high,False,False,high_fit
+COMP-011,Radiant Insights Cloud,radiant-insights-cloud.com,1115,North America,B2B SaaS,Salesforce,True,high,False,False,high_fit
+COMP-012,Frontline Attainment AI,frontline-attainment-ai.com,1200,North America,FinTech,HubSpot,True,high,False,False,high_fit
+COMP-013,Crest Enable Software,crest-enable-software.com,1285,Europe,HealthTech,Pipedrive,True,high,False,False,high_fit
+COMP-014,Elevate Analytics Systems,elevate-analytics-systems.com,1370,North America,DevTools,Salesforce,True,high,False,False,high_fit
+COMP-015,Bridge Rep Labs,bridge-rep-labs.com,1455,Europe,Cybersecurity,HubSpot,True,high,False,False,high_fit
+COMP-016,Apex Planning Cloud,apex-planning-cloud.com,1540,North America,B2B SaaS,Salesforce,True,high,False,False,high_fit
+COMP-017,Momentum Performance AI,momentum-performance-ai.com,1625,North America,FinTech,HubSpot,True,high,False,False,high_fit
+COMP-018,Prime Routing Software,prime-routing-software.com,1710,Europe,HealthTech,Pipedrive,True,high,False,False,high_fit
+COMP-019,Ramp Workspace Systems,ramp-workspace-systems.com,1795,North America,DevTools,Salesforce,True,high,False,False,high_fit
+COMP-020,Velocity Cloud Labs,velocity-cloud-labs.com,1880,Europe,Cybersecurity,HubSpot,True,high,False,False,high_fit
+COMP-021,Clearpath Workflow Software,clearpath-workflow-software.io,110,North America,IT Services,HubSpot,True,medium,False,False,medium_fit
+COMP-022,Oakline Automation Systems,oakline-automation-systems.io,150,Europe,Logistics Software,Pipedrive,True,medium,False,False,medium_fit
+COMP-023,Bluepeak Systems Labs,bluepeak-systems-labs.io,190,APAC,EdTech,Zoho,True,medium,False,False,medium_fit
+COMP-024,Ironwood Operations Cloud,ironwood-operations-cloud.io,230,North America,Analytics,HubSpot,False,medium,False,False,medium_fit
+COMP-025,Lattice Reporting AI,lattice-reporting-ai.io,270,Europe,Workflow Tools,Salesforce,True,medium,False,False,medium_fit
+COMP-026,Fieldstone Intelligence Software,fieldstone-intelligence-software.io,310,North America,IT Services,HubSpot,True,medium,False,False,medium_fit
+COMP-027,Cobalt Productivity Systems,cobalt-productivity-systems.io,350,Europe,Logistics Software,Pipedrive,True,medium,False,False,medium_fit
+COMP-028,Redwood Enablement Labs,redwood-enablement-labs.io,390,APAC,EdTech,Zoho,False,medium,False,False,medium_fit
+COMP-029,Trailhead Scheduling Cloud,trailhead-scheduling-cloud.io,430,North America,Analytics,HubSpot,True,medium,False,False,medium_fit
+COMP-030,Horizon Collaboration AI,horizon-collaboration-ai.io,470,Europe,Workflow Tools,Salesforce,True,medium,False,False,medium_fit
+COMP-031,Openlane Data Software,openlane-data-software.io,510,North America,IT Services,HubSpot,True,medium,False,False,medium_fit
+COMP-032,Granite Planning Systems,granite-planning-systems.io,550,Europe,Logistics Software,Pipedrive,False,medium,False,False,medium_fit
+COMP-033,Brightline Revenue Labs,brightline-revenue-labs.io,590,APAC,EdTech,Zoho,True,medium,False,False,medium_fit
+COMP-034,Highmark Support Cloud,highmark-support-cloud.io,630,North America,Analytics,HubSpot,True,medium,False,False,medium_fit
+COMP-035,Westbridge Network AI,westbridge-network-ai.io,670,Europe,Workflow Tools,Salesforce,True,medium,False,False,medium_fit
+COMP-036,Maple Advisory Systems,maple-advisory-systems.co,13,North America,Agency,None,False,low,False,False,low_fit
+COMP-037,Willow Studio Labs,willow-studio-labs.co,20,Europe,Consulting,HubSpot Free,False,low,False,False,low_fit
+COMP-038,Birch Works Cloud,birch-works-cloud.co,27,APAC,Media,Sheets,False,low,False,False,low_fit
+COMP-039,Juniper Collective AI,juniper-collective-ai.co,34,LATAM,Education,None,False,low,False,False,low_fit
+COMP-040,Cedar Consulting Software,cedar-consulting-software.co,41,North America,Nonprofit,Notion,False,low,False,False,low_fit
+COMP-041,Spruce Media Systems,spruce-media-systems.co,48,North America,Agency,None,False,low,False,False,low_fit
+COMP-042,Elm Partners Labs,elm-partners-labs.co,55,Europe,Consulting,HubSpot Free,False,low,False,False,low_fit
+COMP-043,Aspen Labs Cloud,aspen-labs-cloud.co,62,APAC,Media,Sheets,False,low,False,False,low_fit
+COMP-044,Poplar Services AI,poplar-services-ai.co,69,LATAM,Education,None,False,low,False,False,low_fit
+COMP-045,Alder Projects Software,alder-projects-software.co,76,North America,Nonprofit,Notion,False,low,False,False,low_fit
+COMP-046,Orbit Systems Labs,orbit-systems-labs.net,340,North America,B2B SaaS,HubSpot,True,existing_customer,True,False,existing_customer
+COMP-047,Delta Logistics Cloud,delta-logistics-cloud.net,460,Europe,Logistics,HubSpot,True,existing_customer,True,False,existing_customer
+COMP-048,Nimbus Cloud AI,nimbus-cloud-ai.net,580,North America,Infrastructure,HubSpot,True,existing_customer,True,False,existing_customer
+COMP-049,Forge Security Software,forge-security-software.net,700,APAC,Security,HubSpot,True,existing_customer,True,False,existing_customer
+COMP-050,Helix Health Systems,helix-health-systems.net,820,Europe,HealthTech,HubSpot,True,existing_customer,True,False,existing_customer
+COMP-051,QuotaForge AI,quotaforge-ai.com,42,North America,Competitor,Salesforce,True,excluded,False,True,competitor
+COMP-052,Competify Labs,competify-labs.com,72,Europe,Competitor,HubSpot,True,excluded,False,True,competitor
+COMP-053,Agency Stack Partners,agency-stack-partners.com,102,North America,Agency,HubSpot,True,excluded,False,True,agency
+COMP-054,LeadBurst Services,leadburst-services.com,132,APAC,Vendor,Pipedrive,True,excluded,False,True,vendor
+COMP-055,RevPilot Consulting,revpilot-consulting.com,162,Europe,Consulting,HubSpot,True,excluded,False,True,consultancy
+COMP-056,CryptoFast Bonus,cryptofast-bonus.biz,1,Unknown,Unknown,Unknown,False,junk,False,True,junk
+COMP-057,WinMoney Daily,winmoney-daily.biz,1,Unknown,Unknown,Unknown,False,junk,False,True,junk
+COMP-058,Instant SEO Rocket,instant-seo-rocket.biz,1,Unknown,Unknown,Unknown,False,junk,False,True,junk
+COMP-059,Lottery Syndicate Pro,lottery-syndicate-pro.biz,1,Unknown,Unknown,Unknown,False,junk,False,True,junk
+COMP-060,LinkFarm Engine,linkfarm-engine.biz,1,Unknown,Unknown,Unknown,False,junk,False,True,junk

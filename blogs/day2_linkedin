@@ -1,0 +1,18 @@
+Day 2 of the series is up.
+
+This one is about scope.
+
+I tried to answer one practical question: how much freedom in an inbound triage system actually pays for itself?
+
+I compared four designs:
+
+- exhaustive deterministic workflow
+- rule-based adaptive workflow
+- bounded adaptive agent
+- broad autonomous agent
+
+My conclusion: the bounded adaptive agent is the best trade.
+
+Day 2 is the reasoning behind that choice.
+
+#AIAgents #AppliedAI #WorkflowAutomation #RevOps #CustomerOps #B2BSaaS #AIEngineering #Operations #GTMEngineering #ProductBuilding
